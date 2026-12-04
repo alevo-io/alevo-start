@@ -324,6 +324,25 @@ details p{padding:0 0 22px;color:var(--muted);font-size:17px;max-width:680px}
 
 /* cta + footer */
 .cta{text-align:center;padding:130px 28px;background:linear-gradient(180deg,#fff,#faf5fe)}
+.price{max-width:1144px;margin:56px auto 0;text-align:left}
+.price .ph{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+.price .ph b{font-family:var(--head);font-size:22px;letter-spacing:-.02em}
+.price .ph span{font-size:14px;color:var(--muted)}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,340px));gap:16px;margin-top:20px}
+.pcol{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 22px 20px}
+.pcol.ent{background:var(--soft)}
+.pcol .tn{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--purple)}
+.pcol .old{margin-top:12px;font-size:15px;color:#9a9aa8;text-decoration:line-through}
+.pcol .eb{font-family:var(--head);font-size:32px;font-weight:700;letter-spacing:-.03em;line-height:1.05;color:var(--ink)}
+.pcol .eb small{display:block;margin-top:2px;font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+.pcol .ebl{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;color:#c2185b;background:var(--k50);padding:3px 8px;border-radius:6px}
+.pcol ul{list-style:none;margin-top:16px;display:grid;gap:8px;border-top:1px solid var(--line);padding-top:14px}
+.pcol li{font-size:14px;line-height:1.4;color:var(--ink2);display:flex;gap:8px}
+.pcol li:before{content:"✓";color:var(--ok);font-weight:700;flex:none}
+.pcol .ind{font-family:var(--head);font-size:24px;font-weight:700;margin-top:12px;letter-spacing:-.02em}
+.price .pnote{margin-top:16px;font-size:13.5px;color:var(--muted)}
+@media (max-width:1020px){.pgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.pgrid{grid-template-columns:1fr}}
 .cta h2{margin:0 auto;max-width:760px;font-size:clamp(34px,4.6vw,58px)}
 .cta p{font-size:20px;color:var(--muted);margin-top:18px}
 .cta .btns{justify-content:center}
@@ -522,25 +541,39 @@ footer .note{grid-column:1/-1;font-size:12.5px;color:#9a9aa8;margin-top:10px}
   <div class="in">
     <div class="sh"><h2>Was zuerst gefragt wird</h2></div>
     <div class="faq">
-      <details><summary>Was kostet der Start?</summary><p>Nichts. Die Registrierung dauert 2 Minuten, danach legt ihr direkt euren ersten Eintrag an.</p></details>
-      <details><summary>Welche Daten sieht die andere Seite?</summary><p>Den Eintrag und das Briefing. Namen, Kontaktdaten und Unterlagen teilt ihr selbst im Chat, wenn ihr wollt.</p></details>
+      <details><summary>Was kostet der Start?</summary><p>Nichts. Account und Einträge sind kostenfrei, und es wird keine Kreditkarte und kein Bankkonto abgefragt. Die Registrierung dauert 2 Minuten, danach legt ihr direkt eure Einträge an.</p></details>
+      <details><summary>Was kostet alevo später?</summary><p>Später kommen monatliche Tarife: Single 19 € für Einzelpersonen, für Unternehmen mit Produkt-Uploads ab 99 €. Die geplanten Preise seht ihr <a href="#preise">ganz unten</a>. Vor der Preiseinführung informieren wir alle rechtzeitig.</p></details>
+      <details><summary>Wer ist Early Bird, und wie lange gilt der Rabatt?</summary><p>Early Bird ist jeder, der sich vor der Preiseinführung registriert und Einträge anlegt. Ihr zahlt dann ein Jahr lang nur 50 % des monatlichen Preises. Das Jahr beginnt erst mit der Preiseinführung, früh zu starten kostet euch also nichts.</p></details>
+      <details><summary>Gilt der Rabatt auch bei Tarifwechsel oder Kündigung?</summary><p>Der Rabatt gilt für den Tarif, in dem ihr bei Preiseinführung seid. Ein späterer Wechsel in einen höheren Tarif ist nicht rabattiert. Wer kündigt und später zurückkommt, zahlt den regulären Preis.</p></details>
+      <details><summary>Welche Daten sieht die andere Seite?</summary><p>Nur das Briefing: ob und warum es passt. Was ihr in euren Eintrag geschrieben habt, sieht die andere Seite nicht. Namen, Kontaktdaten und Unterlagen teilt ihr selbst im Chat, wenn ihr wollt.</p></details>
       <details><summary>Ab wann bekommen wir ein Match?</summary><p>Sobald alevo einen Eintrag findet, der mit mindestens 70 % passt. Das kann heute sein oder an dem Tag, an dem der passende Eintrag dazukommt.</p></details>
       <details><summary>Entscheidet alevo für uns?</summary><p>Nein. alevo prüft und legt das Briefing vor. Ob ihr den Chat öffnet und was daraus wird, entscheidet ihr.</p></details>
       <details><summary>Wo liegen unsere Daten?</summary><p>In der EU. alevo läuft auf europäischer Infrastruktur und nach DSGVO.</p></details>
       <details><summary>Braucht jeder im Team einen eigenen Zugang?</summary><p>Nicht zwingend, aber es lohnt sich. Jeder Zugang bringt eigene Einträge, und jeder Eintrag sucht für euch mit.</p></details>
+      <details><summary>Müssen wir Produkte oder offene Stellen einzeln eintragen?</summary><p>Nein. Produkte und offene Stellen könnt ihr gesammelt hochladen, zum Beispiel per CSV. Wir helfen euch dabei.</p></details>
       <details><summary>Was, wenn wir nichts mehr suchen?</summary><p>Eintrag pausieren oder löschen. Jederzeit.</p></details>
     </div>
   </div>
 </section>
 
 <section class="cta">
-  <h2>Der Start ist kostenfrei. <em>Euer erster Eintrag auch.</em></h2>
-  <p>2 Minuten Registrierung. So einfach wie ChatGPT oder Claude.</p>
+  <h2>Der Start ist kostenfrei. <em>Eure Einträge auch.</em></h2>
+  <p>Wer jetzt startet, zahlt nach Einführung der Preise ein Jahr lang nur die Hälfte.<br>2 Minuten Registrierung. So einfach wie ChatGPT oder Claude.</p>
   <div class="btns">
     <a class="btn" href="https://www.alevo.io/signup">Jetzt registrieren <span>→</span></a>
     <a class="btn ghost" href="https://cal.com/alevo/20min">20 Minuten kennenlernen</a>
   </div>
   <div class="url">alevo.io/signup</div>
+  <div class="price" id="preise">
+    <div class="ph"><b>Geplante Preise zur Einführung</b><span>Alle werden vor der Einführung rechtzeitig informiert.</span></div>
+    <div class="pgrid">
+      <div class="pcol"><div class="tn">Single</div><div class="old">19 € / Monat</div><div class="eb">9,50 € <small>/ Monat</small></div><span class="ebl">Early Bird, 1 Jahr</span>
+        <ul><li>Für Einzelpersonen</li><li>Eigene Einträge ohne Begrenzung</li></ul></div>
+      <div class="pcol"><div class="tn">Unternehmen</div><div class="old">ab 99 € / Monat</div><div class="eb">ab 49,50 € <small>/ Monat</small></div><span class="ebl">Early Bird, 1 Jahr</span>
+        <ul><li>Für Unternehmen mit Produkt-Uploads</li><li>Tarife je nach Umfang</li></ul></div>
+    </div>
+    <p class="pnote">Single inkl. MwSt., Unternehmenstarife zzgl. MwSt. Der Early-Bird-Rabatt gilt für den Tarif, in dem ihr bei Preiseinführung seid.</p>
+  </div>
 </section>
 </main>
 
